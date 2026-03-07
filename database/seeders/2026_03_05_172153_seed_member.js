@@ -6,19 +6,19 @@ async function up({context: QueryInterface}) {
       
       {
         teamId: 1,
-        fullName: 'Pista',
+        fullName: 'Jakab Pista',
         position: 'kapus'
       },
 
       {
         teamId: 2,
-        fullName: 'Sándor',
+        fullName: 'Sándor Pál',
         position: 'csatár'
       },
 
       {
         teamId: 3,
-        fullName: 'Gábor',
+        fullName: 'Gábor János',
         position: 'kapus'
       },
 

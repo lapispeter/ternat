@@ -1,71 +1,110 @@
 # Végpontok
 
-## Books
+## Teams
 
 |végpont|metódus|Auth|CRUD|Leirás|
 |-|-|-|-|-|
-|/books|GET|igen|read|Könyvek lekérése|
-|/books|POST|igen|create|Új könyv felvitele|
-|/books/:id|PUT|igen|update|Könyv frissitése|
-|/books/:id|DELETE|igen|delete|Könyv törlése|
+|/teams|GET|igen|read|Csoportok olvasása|
+|/teams|POST|igen|create|Új csoport létrehozása|
+|/teams/:id|PUT|igen|update|Csoport frissitése|
+|/teams/:id|DELETE|igen|delete|Csoport törlése|
 
-### Könyvek lekérdezése
+### Csoportok olvasása
 
-*/api/books GET
+*/api/teams GET
 
-### Új könyv felvétele
+### Új csoport létrehozása
 
-*/api/books POST
+*/api/teams POST
 
 ```json
 
-{
-            "id": 1,
-            "name": "Kakasok",
-            "city": "Szolnok",
-            "league": "városi liga"
-            
-        },
-        {
-            "id": 2,
-            "name": "Kacsák",
-            "city": "Szeged",
-            "league": "megyei liga",
-            
-        },
-
-        {
-            "id": 1,
-            "teamId": 1,
-            "fullName": "Pista",
-            "position": "kapus",
-            "createdAt": "2026-03-05T16:39:03.293Z",
-            "updatedAt": "2026-03-05T16:39:03.293Z"
-        },
-        {
-            "id": 2,
-            "teamId": 2,
-            "fullName": "Sándor",
-            "position": "csatár",
-            "createdAt": "2026-03-05T16:39:03.293Z",
-            "updatedAt": "2026-03-05T16:39:03.293Z"
-        },
-
+    {
+        "name": "Kakasok",
+        "city": "Szolnok",
+        "league": "városi liga"  
+    }
 
 ```
 
-### Könyv frissitése
+### Csoport frissitése
 
-*/api/books/2 PUT
+*/api/teams/2 PUT
 
-ugyanaz mint a postnál
+```json
+    {
+        "id": 2,
+        "name": "Kacsák",
+        "city": "Szeged",
+        "league": "megyei liga",
+            
+    }
+```
 
+### Csoport törlése
 
-### Könyv törlése
+*/api/teams/2 DELETE
 
-*/api/books/2 DELETE
+```json
+    {
+        "id": 2,
+        "name": "Kacsák",
+        "city": "Szeged",
+        "league": "megyei liga",
+            
+    }
+```
 
+## Members
 
-##Customerts
+|végpont|metódus|Auth|CRUD|Leirás|
+|-|-|-|-|-|
+|/members|GET|igen|read|Tagok olvasása|
+|/members|POST|igen|create|Új tag létrehozása|
+|/members/:id|PUT|igen|update|Tag adatainak frissitése|
+|/members/:id|DELETE|igen|delete|Tag törlése|
 
-ua mint fent átmásolni
+### Tagok olvasása
+
+*/api/members GET
+
+### Új tag létrehozása
+
+*/api/members POST
+
+```json
+
+    {
+        "teamId": 1,
+        "fullName": "Pista",
+        "position": "kapus" 
+    }
+
+```
+
+### Tag adatainak frissitése
+
+*/api/members/2 PUT
+
+```json
+    {
+        "id": 2,
+        "teamId": 2,
+        "fullName": "Sándor Pál",
+        "position": "csatár"
+    }
+```
+
+### Tag törlése
+
+*/api/members/2 DELETE
+
+```json
+    {
+        "id": 2,
+        "teamId": 2,
+        "fullName": "Sándor Pál",
+        "position": "csatár"
+    }
+```
+
